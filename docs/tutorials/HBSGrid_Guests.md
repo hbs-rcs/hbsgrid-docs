@@ -1,4 +1,10 @@
-# HBSGrid Guest Access: Account Setup and VPN Instructions
+---
+tags:
+  - Guests
+  - VPN
+  - Ivanti
+---
+# HBSGrid Guest Access: Account Setup and VPN Instructions {#GuestAccess}
 
 ## First-Time Guests: Set Up Your Account and Access the HBSGrid
 
