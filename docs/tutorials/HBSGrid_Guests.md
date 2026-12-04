@@ -56,7 +56,7 @@ After your account is created and Duo is activated, you’ll see a page that say
 
 ### Step 3: Install and Configure Ivanti VPN
 
-1. Download and install Ivanti for [Windows](https://downloads.secure.ctfassets.net/beh2ph2tgbqk/1x8GfPyxaO4DaJS6SgrU75/52d37eeeaa640bcf1f9d7b07ee30057e/ps-pulse-win-22.8r6-b44527-64bit-installer.msi) or [macOS](https://downloads.secure.ctfassets.net/beh2ph2tgbqk/3pN8dyGs16ZSnrhgcpDga3/f791bf5f25fa7c11f5b7da8b4e25f428/ps-pulse-mac-22.8r6-b44527-installer.pkg.zip), accepting all default settings.
+1. Download and install Ivanti for [Windows](https://downloads.secure.ctfassets.net/beh2ph2tgbqk/5unwnXArczJj30DfANRD5O/75eb3bc73af795e23f8e14eec0090367/ps-pulse-win-25.1.0-b1399-64bit-installer.msi) or [macOS](https://downloads.secure.ctfassets.net/beh2ph2tgbqk/2tn0LCP93dtCWuyXa3uTxl/4b128022b8e3ff6c2b414db18010411d/ps-pulse-mac-25.1.0-b1399-installer.pkg.zip), accepting all default settings.
 2. Open the Ivanti application on your computer.
 3. Check whether **HBS VPN SSO** is listed as a connection:
    - **If HBS VPN SSO is listed:** Select it, then select **Connect**.
