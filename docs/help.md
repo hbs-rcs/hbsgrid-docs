@@ -9,7 +9,7 @@ To help us help you, **please work through the relevant list(s)** and **include 
 
 ## HBSGrid Account & Login Issues
 
-1.  **If you are a guest**, have you successfully completed our [instructions](https://secure.hbs.edu/accountManagement/guest/research/new-member-instructions) to obtain access to the cluster?
+1.  **If you are a guest**, have you successfully completed our [instructions](https://hbs-rcs.github.io/hbsgrid-docs/tutorials/HBSGrid_Guests/) to obtain access to the cluster?
 2.  Are you **[connected to the appropriate network](https://hbs-rcs.github.io/hbsgrid-docs/trouble/#network-and-vpn)**: i.e., the HBS VPN if off-campus, or to the wired HBS ethernet/HBSSECURE wireless if on-campus? 
     - *Please note that using Harvard Secure VPN/Wireless or a non-HBS ethernet connection will not work.*
 3.  Are you using the **correct username and login hostnames** as outlined in our [Quick Start guide](https://hbs-rcs.github.io/hbsgrid-docs/#quick-start)?
