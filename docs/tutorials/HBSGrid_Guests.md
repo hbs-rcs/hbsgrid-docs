@@ -75,7 +75,7 @@ After your account is created and Duo is activated, you’ll see a page that say
 
 ### Install and Configure Ivanti Secure
 
-1. Install the updated version of Ivanti Secure for [Windows](https://downloads.secure.ctfassets.net/beh2ph2tgbqk/5unwnXArczJj30DfANRD5O/75eb3bc73af795e23f8e14eec0090367/ps-pulse-win-25.1.0-b1399-64bit-installer.msi) or [macOS](https://downloads.secure.ctfassets.net/beh2ph2tgbqk/2tn0LCP93dtCWuyXa3uTxl/4b128022b8e3ff6c2b414db18010411d/ps-pulse-mac-25.1.0-b1399-installer.pkg.zip), accepting all default settings.
+1. Install the [updated version of Ivanti Secure](https://www.hbs.edu/research-computing-services/help/ivanti-installers), accepting all default settings.
 2. Open the Ivanti application on your computer.
 3. Check whether **HBS VPN SSO** is listed as a connection:
    - **If HBS VPN SSO is listed:** Select it, then select **Connect**. Sign in with your HBS Guest Account and password, and approve the Duo Mobile push notification.
